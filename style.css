@@ -1,0 +1,149 @@
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fff;
+    color: #222;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .logo {
+    font-weight: bold;
+    font-size: 1.5em;
+  }
+  
+  .menu a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+  }
+  
+  .hero-text {
+    max-width: 50%;
+  }
+  
+  .badge {
+    display: inline-block;
+    background-color: #e6f4ff;
+    color: #0077cc;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-text h1 {
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .btn-acessar {
+    padding: 12px 30px;
+    background-color: #2196f3;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+  }
+  
+  .scroll-more {
+    color: #0077cc;
+    font-size: 14px;
+  }
+  
+  .hero-image {
+    position: relative;
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .pessoa-programa {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .tech-icon {
+    width: 40px;
+    position: absolute;
+  }
+  
+.menu a {
+    margin-left: 15px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+p.subtitulo {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+  border: 2px solid transparent;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.icon {
+  width: 15px;
+  height: 15px;
+  background: #4db8ff;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+.card p {
+  color: #666;
+  font-size: 14px;
+}
